@@ -1,0 +1,4 @@
+## Port De-Embedding
+Since we will be using a TRL calibration when measuring our devices, it is important to use port de-embedding in our HFSS simulations so that the reference plane is the same for simulated and measured data. To de-embed a port, expand the Excitations section under the design name in the Project Manager window and click on the port number. Then, in the Properties window below, click the "Deembed" checkbox and enter the "Deembed Distance" (TRL reference plane). Repeat this for each port. 
+
+![image](https://github.com/CourseReps/ECEN452-Spring2016/blob/master/Resources/HFSS_Help/HFSS_DeEmbedding.png)
